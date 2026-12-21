@@ -29,53 +29,53 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "amplify_auth_cognito",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/amplify_auth_cognito.xcframework.zip",
-            checksum: "def904ef76ae7f51fc7752b28d20ccc28d672d762d950d5c147b9ed4e7302abf"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/amplify_auth_cognito.xcframework.zip",
+            checksum: "b1b0c1c9680be4c289e196550db7202e22b79218cf90803779a859e246f2dadb"
         ),
         .binaryTarget(
             name: "amplify_secure_storage",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/amplify_secure_storage.xcframework.zip",
-            checksum: "eeaddc212412c83815fb8f211ab6dc05b77e8f2c0b88bbcf18b1962c8e4cc3e4"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/amplify_secure_storage.xcframework.zip",
+            checksum: "0a61d4da248a8354d211c34a271a4798890dc4dcc384d35f540f4b58adb65b5b"
         ),
         .binaryTarget(
             name: "App",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/App.xcframework.zip",
-            checksum: "8b9a6b1f4a22ca77a9848fad6a96e7c0fa6f23f2767ada24d7363c1c62661085"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/App.xcframework.zip",
+            checksum: "2ed9e0434db1549ca7a405416f39d7d52a1e7429e8ed0fab13076446b0946f1f"
         ),
         .binaryTarget(
             name: "device_info_plus",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/device_info_plus.xcframework.zip",
-            checksum: "61efc744b00c1a04f9546799c88b3354cf72a8caa8cf72e9b0b0196b3f28a9dc"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/device_info_plus.xcframework.zip",
+            checksum: "a7ec979cca6b5975c528a78ee361e2431d9ca423c8dfad21d6a8ee4d619fc04c"
         ),
         .binaryTarget(
             name: "Flutter",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/Flutter.xcframework.zip",
-            checksum: "a9a9c34bd17a2ba2bb014bc7de7bd7306d7e18c92c5ce4dd5dcbda397eff732f"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/Flutter.xcframework.zip",
+            checksum: "9ff82c2984bd4f44eaf12fff4d3c211642c41a9606f6d9c2e4a774489ecde0b4"
         ),
         .binaryTarget(
             name: "FlutterPluginRegistrant",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/FlutterPluginRegistrant.xcframework.zip",
-            checksum: "54230546734f7f077017e6c54d6e2e74189acb317712342177bce9b8d5a2ea38"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/FlutterPluginRegistrant.xcframework.zip",
+            checksum: "ac0440e9a5b64a28b66ee5ffdfd8474f5d0fe27fccba28702eb01d9a810b4601"
         ),
         .binaryTarget(
             name: "package_info_plus",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/package_info_plus.xcframework.zip",
-            checksum: "59daeddecd3c50265ce2aaf78f37c440f519216df14cde6b89108ca8fe0f37a2"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/package_info_plus.xcframework.zip",
+            checksum: "b1e16f83b18c77cc8d47788f6196204a286fb122abe510e2b1b5736b322ec98c"
         ),
         .binaryTarget(
             name: "path_provider_foundation",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/path_provider_foundation.xcframework.zip",
-            checksum: "c02f3d37e5313de2ac3dbfd05ae2cb3122a124f51e6a984348dea41c0b211d29"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/path_provider_foundation.xcframework.zip",
+            checksum: "4e5e70db3897110af8a4f603ac9b9e557fe475c936e46dddd17009cabb5d0b7a"
         ),
         .binaryTarget(
             name: "UmoAuthSdk",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/UmoAuthSdk.xcframework.zip",
-            checksum: "61b31a9965be57384f23a99c977efb026241befad7f58d0c04d800b2a0405476"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/UmoAuthSdk.xcframework.zip",
+            checksum: "7be43dd7e0d32368f12a31f0a0712cf9cf269014f35851f153e7c9f8a8564dfe"
         ),
         .binaryTarget(
             name: "url_launcher_ios",
-            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.82-internal/url_launcher_ios.xcframework.zip",
-            checksum: "157c59cdb3e61467d06bc7bda00c1499769a84f0aa3ec2411ebacc9e7070ad87"
+            url: "https://github.com/cts-platforms/umo-authsdk/releases/download/1.0.83-internal/url_launcher_ios.xcframework.zip",
+            checksum: "6dcc463d13c998a93ecce3ceb8b5e4fb5f2c989859bbc2f61721133476953216"
         )
     ]
 )
